@@ -1,0 +1,28 @@
+name: Update Ozon Stock
+
+on:
+  schedule:
+    - cron: '*/10 6-14 * * 1-6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Convert Tilda feed to Ozon stock
+        env:
+          LC_ALL: C.UTF-8
+          LANG: C.UTF-8
+        run: |
+          curl -s "https://trivan.ru/tstore/yml/b9d69bc4d69a68d3151e80fd10c895fc.yml" \
+          | sed -E 's/<count>([0-9]+)<\/count>/<outlets><outlet instock="\1" warehouse_name="Саранск Тарантас"\/><\/outlets>/g' > feed.xml
+      - name: Save file
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add feed.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update stock" && git push)
