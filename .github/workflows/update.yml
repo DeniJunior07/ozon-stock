@@ -2,7 +2,8 @@ name: Update Ozon Stock
 
 on:
   schedule:
-    - cron: '*/30 6-13 * * 1-6'
+    - cron: '*/30 6-13 * * 1-6' # Пн-Сб каждые 30 мин с 09:00 до 17:00 МСК
+    - cron: '5 21 * * 6'       # Вс в 00:05 МСК (очистка остатков на выходной)
   workflow_dispatch:
 
 permissions:
@@ -17,9 +18,14 @@ jobs:
         env:
           LC_ALL: C.UTF-8
           LANG: C.UTF-8
+          TILDA_URL: "https://trivan.ru/tstore/yml/b9d69bc4d69a68d3151e80fd10c895fc.yml"
         run: |
-          curl -s "https://trivan.ru/tstore/yml/b9d69bc4d69a68d3151e80fd10c895fc.yml" \
-          | sed -E 's/<count>([0-9]+)<\/count>/<outlets><outlet instock="\1" warehouse_name="Саранск Тарантас"\/><\/outlets>/g' > feed.xml
+          DAY=$(TZ=Europe/Moscow date +%u)
+          if [ "$DAY" = "7" ]; then
+            curl -s "$TILDA_URL" | sed -E 's/<count>[0-9]+<\/count>//g' > feed.xml
+          else
+            curl -s "$TILDA_URL" | sed -E 's/<count>([0-9]+)<\/count>/<outlets><outlet instock="\1" warehouse_name="Саранск Тарантас"\/><\/outlets>/g' > feed.xml
+          fi
       - name: Save file
         run: |
           git config --local user.email "action@github.com"
