@@ -2,8 +2,8 @@ name: Update Ozon Stock
 
 on:
   schedule:
-    - cron: '*/30 6-13 * * 1-6' # Пн-Сб каждые 30 мин с 09:00 до 17:00 МСК
-    - cron: '5 21 * * 6'       # Вс в 00:05 МСК (очистка остатков на выходной)
+    - cron: '*/30 6-13 * * 1-6' # Пн-Сб каждые 30 мин с 09:00 до 17:00
+    - cron: '5 21 * * 6'       # Вс в 00:05 (пауза на воскресенье)
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ jobs:
         run: |
           DAY=$(TZ=Europe/Moscow date +%u)
           if [ "$DAY" = "7" ]; then
-            curl -s "$TILDA_URL" | sed -E 's/<count>[0-9]+<\/count>//g' > feed.xml
+            echo "Sunday pause" > feed.xml
           else
             curl -s "$TILDA_URL" | sed -E 's/<count>([0-9]+)<\/count>/<outlets><outlet instock="\1" warehouse_name="Саранск Тарантас"\/><\/outlets>/g' > feed.xml
           fi
