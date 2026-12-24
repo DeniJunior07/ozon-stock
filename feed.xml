@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-24T10:44:00+03:00">
+<yml_catalog date="2026-12-24T11:40:00+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -4689,7 +4689,7 @@
 		<offer id="AR 889">
 			<picture>https://static.tildacdn.com/stor3866-3436-4861-b039-303163626130/195dffc3dab4ed1d870937e30b545d78.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/961887272283-prokladka-poluosi-ford-transit-06gt-rwd</url>
-			<outlets><outlet instock="73" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="71" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>100.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5040,7 +5040,7 @@
 		<offer id="28754">
 			<picture>https://static.tildacdn.com/stor6336-6539-4164-a431-386431303061/fb1fe93217d41dd84852c0a1269f3b69.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/804286788593-salnik-zadnei-stupitsi-ford-transit-06gt</url>
-			<outlets><outlet instock="80" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="78" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5515,7 +5515,7 @@
 		<offer id="1746967">
 			<picture>https://static.tildacdn.com/stor3632-6239-4232-b561-373230616437/deeb9e9f3919d312850607c933e1d227.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/554240862303-forsunka-toplivnaya-ford-transitpeugeotc</url>
-			<outlets><outlet instock="190" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="187" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>17500.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7397,7 +7397,7 @@
 		<offer id="1930091/">
 			<picture>https://static.tildacdn.com/stor6531-3964-4362-a136-656363346664/ca4660a79cd8085a5876b8d539ec4e71.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/680096193463-filtr-toplivnii-ford-transit-06gt-155-ls</url>
-			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -9430,7 +9430,7 @@
 		<offer id="1681537/">
 			<picture>https://static.tildacdn.com/stor3536-3562-4238-b032-613031376263/e89850ac27d41c6479aba468d8770348.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/880783373973-plata-zadnego-fonarya-ford-transit-06gt</url>
-			<outlets><outlet instock="183" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="182" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -14867,7 +14867,7 @@
 		</offer>
 		<offer id="TWM 2483338">
 			<url>https://trivan.ru/catalog/tproduct/698943658343-fonar-stop-signala-dop-stop-signal-ford</url>
-			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1800.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
