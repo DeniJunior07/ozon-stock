@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25T14:13:18+03:00">
+<yml_catalog date="2026-12-25T15:45:06+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -1805,7 +1805,7 @@
 		<offer id="ATY 0105130010">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/783796636723-fonar-gabaritnii-bokovoi-ford-transit-20</url>
-			<outlets><outlet instock="41" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="40" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>600.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -3915,7 +3915,7 @@
 		<offer id="1301104">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/829643130433-krishka-rasshiritelnogo-bachka-ford-tran</url>
-			<outlets><outlet instock="21" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="20" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7100,7 +7100,7 @@
 		</offer>
 		<offer id="M 610427">
 			<url>https://trivan.ru/catalog/tproduct/210789120613-fonar-zadnii-levii-bez-plati-ford-tranzi</url>
-			<outlets><outlet instock="37" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="36" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1400.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7117,7 +7117,7 @@
 		</offer>
 		<offer id="M 610426">
 			<url>https://trivan.ru/catalog/tproduct/688074979123-fonar-zadnii-pravii-bez-plati-ford-tranz</url>
-			<outlets><outlet instock="36" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="35" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1400.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -13594,6 +13594,15 @@
 			<currencyId>RUR</currencyId>
 			<categoryId>368347127813</categoryId>
 			<name>Вилка КПП (3/4 передачи) FIAT</name>
+		</offer>
+		<offer id="ALB5711YX">
+			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
+			<url>https://trivan.ru/catalog/tproduct/272516729083-generator-ford-transit-fwdpeugeot-boxer</url>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
+			<price>20000.00</price>
+			<currencyId>RUR</currencyId>
+			<categoryId>368347127813</categoryId>
+			<name>Генератор Ford Transit FWD/Peugeot Boxer EURO 5 6PK KRAUF</name>
 		</offer>
 		<offer id="3949301">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
