@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25T12:13:00+03:00">
+<yml_catalog date="2026-12-25T14:13:18+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -846,7 +846,7 @@
 		<offer id="804902">
 			<picture>https://static.tildacdn.com/stor6330-6134-4835-b531-363339363162/759d875890ce20d87640024a68c5d646.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/582965310713-vtulka-stabilizatora-zadnyaya-ford-trans</url>
-			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>650.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -949,15 +949,6 @@
 			<categoryId>273098463073</categoryId>
 			<name>Сальник хвостовика моста гайкой Ford Transit 14&gt; FORD</name>
 		</offer>
-		<offer id="PBP071">
-			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
-			<url>https://trivan.ru/catalog/tproduct/533258174143-tormoznie-kolodki-perednie-ford-transit</url>
-			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
-			<price>2300.00</price>
-			<currencyId>RUR</currencyId>
-			<categoryId>273098463073</categoryId>
-			<name>Тормозные колодки передние Ford Transit 2014&gt; PATRON</name>
-		</offer>
 		<offer id="VKBA7085">
 			<picture>https://static.tildacdn.com/stor3330-6463-4735-b339-396338353739/6cc15ef650cad162052f2e890dcc0895.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/762397942673-podshipnik-perednii-stupitsa-v-sbore-for</url>
@@ -1051,7 +1042,7 @@
 		<offer id="PBP098">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/685598718283-tormoznie-kolodki-zadnie-ford-transit-20</url>
-			<outlets><outlet instock="6" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="5" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1950.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -1976,7 +1967,7 @@
 		<offer id="ATY 0105010008">
 			<picture>https://static.tildacdn.com/stor3861-3963-4037-b437-623536313463/b510b3f078d69a22d12ec5765af7b590.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/133323798013-gaika-kolesa-m14h15mm-chyornaya-ford-tra</url>
-			<outlets><outlet instock="83" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="82" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>200.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -2003,7 +1994,7 @@
 		<offer id="2368958">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/743267734953-motor-otopitelya-ford-transit-2014gt-jmc</url>
-			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>4650.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -2324,7 +2315,7 @@
 		<offer id="RP00655">
 			<picture>https://static.tildacdn.com/stor6538-3464-4231-b565-316633316335/4522dd615cb983bda159b7b44b2b2090.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/749776591963-datchik-abs-zadnii-ford-transit-14gt-rwd</url>
-			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1150.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -2404,7 +2395,7 @@
 		<offer id="ATY 0105010009">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/246786176523-shpilka-kolesa-zadnyaya-m14h15mm-60mm-fo</url>
-			<outlets><outlet instock="121" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="120" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>180.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
@@ -3321,7 +3312,7 @@
 		<offer id="1576434">
 			<picture>https://static.tildacdn.com/stor3330-6438-4265-a665-343739626236/47d7d9df922188c4b66a926d26234aea.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/794189540853-gaika-kolesnaya-m14h2mm-ford-transit-200</url>
-			<outlets><outlet instock="86" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="81" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>200.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -4778,7 +4769,7 @@
 		<offer id="BSG 30-975-007">
 			<picture>https://static.tildacdn.com/stor3564-6131-4066-b964-373232636162/a9e118b392822910c011ec6c8446ee34.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/382666408403-rolik-dveri-verhnii-ford-transit-06gt-bs</url>
-			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>650.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -4805,7 +4796,7 @@
 		<offer id="STD 622">
 			<picture>https://static.tildacdn.com/stor3165-3035-4661-b764-323765663835/ed54f5ba4cb254175db49570bc777647.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/872146568523-rolik-dveri-nizhnii-ford-transit-06gt-st</url>
-			<outlets><outlet instock="8" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="7" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>550.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5604,7 +5595,7 @@
 		<offer id="1464415">
 			<picture>https://static.tildacdn.com/stor3764-3032-4431-b938-653733303935/728532b22f5b39674bb6f4cbf837f606.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/584734915963-shlang-pered-krishkialyumin-trubka-korpu</url>
-			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>750.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -6122,7 +6113,7 @@
 		<offer id="352690">
 			<picture>https://static.tildacdn.com/stor6563-6465-4564-b036-323634396139/0a0373363125ae870d40ba7cdc25e2c5.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/108151298463-termomufta-ford-transit-06gt-kale</url>
-			<outlets><outlet instock="15" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="14" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>3200.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -6623,6 +6614,15 @@
 			<categoryId>569188313073</categoryId>
 			<name>Крестовина маленькая GU3082ATY</name>
 		</offer>
+		<offer id="ALB7110YX">
+			<picture>https://static.tildacdn.com/stor6264-3561-4764-b763-613935346536/3bd0e34b047b752817a938655429f1c6.jpg</picture>
+			<url>https://trivan.ru/catalog/tproduct/204143802643-generator-ford-transit-2006gt-euro-5-7pk</url>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
+			<price>18000.00</price>
+			<currencyId>RUR</currencyId>
+			<categoryId>569188313073</categoryId>
+			<name>Генератор Ford Transit 2006&gt; EURO 5 7PK KRAUF</name>
+		</offer>
 		<offer id="RL-1469">
 			<picture>https://static.tildacdn.com/stor6230-6162-4563-b461-306432663466/2e032836c6c78911f0ab5f8ebcdeaf89.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/427126448503-podshipnik-perednei-stupitsi-ford-transi</url>
@@ -6805,7 +6805,7 @@
 		<offer id="ATY 0103010029">
 			<picture>https://static.tildacdn.com/stor3165-6561-4263-a238-656666396432/17182bfd58c4eeb0530c14bb353297a8.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/774296542083-shpilka-kolesa-zadnyaya-m14h2mm-60mm-for</url>
-			<outlets><outlet instock="128" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="125" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>180.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7092,7 +7092,7 @@
 		<offer id="ATY 0103010013">
 			<picture>https://static.tildacdn.com/stor3832-6166-4665-b937-663265303364/93563f89f7dac86f20b95ccea483a5bd.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/832721058323-shpilka-kolesa-perednyaya-m14h2mm-40mm-f</url>
-			<outlets><outlet instock="50" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="49" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>150.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7189,7 +7189,7 @@
 		<offer id="2090010102">
 			<picture>https://static.tildacdn.com/stor3235-3637-4530-a665-373938623932/b437d71ff9dc94cae78270f6663736e1.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/333067428323-prokladki-turbinikomplekt-ford-transit-1</url>
-			<outlets><outlet instock="6" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="7" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7446,6 +7446,15 @@
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
 			<name>Втулка переднего рычага передняя Ford Transit 2006&gt; SIDEM</name>
+		</offer>
+		<offer id="30370">
+			<picture>https://static.tildacdn.com/stor3936-3539-4938-a363-623933376566/13a9ff51e0a40e942011a48d72e34255.jpg</picture>
+			<url>https://trivan.ru/catalog/tproduct/837642125773-glushitel-srednyaya-chast-ford-transit-2</url>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
+			<price>4750.00</price>
+			<currencyId>RUR</currencyId>
+			<categoryId>569188313073</categoryId>
+			<name>Глушитель средняя часть Ford Transit 2006&gt; FOBOS</name>
 		</offer>
 		<offer id="801622">
 			<picture>https://static.tildacdn.com/stor6238-3333-4365-b439-386133396263/4db8665e20f6245483e80d46a2170c92.jpg</picture>
@@ -8250,7 +8259,7 @@
 		<offer id="IBRAS 19613">
 			<picture>https://static.tildacdn.com/stor3732-3334-4564-b832-313038393634/c5716433f07e1f486e7a05b26cc75b42.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/497339067343-shlang-radiatora-verhnii-levii-radiatora</url>
-			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>850.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -8723,6 +8732,15 @@
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
 			<name>Сальник на КПП (хвостовика) (нов.арт.) CORTECO</name>
+		</offer>
+		<offer id="FD7H02AL">
+			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
+			<url>https://trivan.ru/catalog/tproduct/576502500923-krilo-perednee-s-otverstiem-levoe-ford-t</url>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
+			<price>4350.00</price>
+			<currencyId>RUR</currencyId>
+			<categoryId>569188313073</categoryId>
+			<name>Крыло переднее с отверстием левое Ford Transit 06&gt; YIH SHENG</name>
 		</offer>
 		<offer id="9676895680">
 			<picture>https://static.tildacdn.com/stor3332-3932-4762-b834-613034323539/c97c59c1902419055449ebb365fd3bc6.jpg</picture>
@@ -9978,6 +9996,15 @@
 			<categoryId>569188313073</categoryId>
 			<name>Шайба форсунки Ford Transit 06&gt; 155 л.с JMC</name>
 		</offer>
+		<offer id="10019106">
+			<picture>https://static.tildacdn.com/stor3662-6232-4335-a132-623764306363/f25a8c1521740b3155ec5a413e980ca7.jpg</picture>
+			<url>https://trivan.ru/catalog/tproduct/294523687323-bamper-pered-levaya-chast-serii-ford-tra</url>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
+			<price>2450.00</price>
+			<currencyId>RUR</currencyId>
+			<categoryId>569188313073</categoryId>
+			<name>Бампер перед левая часть СЕРЫЙ Ford Transit 2006&gt; POLIPLAST</name>
+		</offer>
 		<offer id="20570">
 			<picture>https://static.tildacdn.com/stor3862-6137-4162-b331-356465383961/cf80ccef500b9c136dac868cac349240.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/594043093713-bistrosyom-toplivnoi-trubki-rosteco</url>
@@ -10116,7 +10143,7 @@
 		</offer>
 		<offer id="SSC-1046">
 			<url>https://trivan.ru/catalog/tproduct/167967939383-filtr-salona-ugolnii-ford-transit-06gt-s</url>
-			<outlets><outlet instock="10" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="13" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>350.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -10266,7 +10293,7 @@
 		<offer id="1433949">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/310970760663-skoba-perednego-supporta-l-r-ford-transi</url>
-			<outlets><outlet instock="6" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="5" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>2450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -14325,7 +14352,7 @@
 		<offer id="030.00.015.0005">
 			<picture>https://static.tildacdn.com/stor3234-6436-4539-b864-303735316534/c46fcffb2045c13478ee66273892ef72.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/164546096953-elektrodvigatel-reechnogo-privoda-krokom</url>
-			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>7000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -14406,7 +14433,7 @@
 		<offer id="AVM 1370439">
 			<picture>https://static.tildacdn.com/stor3234-6436-4539-b864-303735316534/c46fcffb2045c13478ee66273892ef72.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/446132791823-shpilka-kolesa-perednyaya-m14h2mm-40mm-f</url>
-			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>150.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -14602,7 +14629,7 @@
 		</offer>
 		<offer id="GIJ17008">
 			<url>https://trivan.ru/catalog/tproduct/933668909933-shlang-tormoznoi-perednii-ford-transit-0</url>
-			<outlets><outlet instock="5" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>750.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
