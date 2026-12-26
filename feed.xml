@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26T09:40:09+03:00">
+<yml_catalog date="2026-12-26T10:40:06+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -4787,7 +4787,7 @@
 		<offer id="STD 622">
 			<picture>https://static.tildacdn.com/stor3165-3035-4661-b764-323765663835/ed54f5ba4cb254175db49570bc777647.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/872146568523-rolik-dveri-nizhnii-ford-transit-06gt-st</url>
-			<outlets><outlet instock="7" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="8" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>550.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -9312,7 +9312,7 @@
 		<offer id="1681537/">
 			<picture>https://static.tildacdn.com/stor3536-3562-4238-b032-613031376263/e89850ac27d41c6479aba468d8770348.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/880783373973-plata-zadnego-fonarya-ford-transit-06gt</url>
-			<outlets><outlet instock="179" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="178" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -10159,7 +10159,7 @@
 		<offer id="ATY 0103210004">
 			<picture>https://static.tildacdn.com/stor3965-3231-4261-a631-393036373335/8c81c0a2d35b24ecde375d4c19e8dec5.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/670406086023-kolpak-kolesa-perednii-bez-nadpisi-ford</url>
-			<outlets><outlet instock="16" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="14" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -10192,7 +10192,7 @@
 		</offer>
 		<offer id="IL181180601">
 			<url>https://trivan.ru/catalog/tproduct/822944918803-patrubok-turbini-pravii-ryumkadlinnii-fo</url>
-			<outlets><outlet instock="5" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1950.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
