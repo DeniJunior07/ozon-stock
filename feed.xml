@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26T11:10:09+03:00">
+<yml_catalog date="2026-12-26T12:40:09+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -3474,7 +3474,7 @@
 		<offer id="BD V 247">
 			<picture>https://static.tildacdn.com/stor3639-3662-4130-b261-316638356237/42a9b1c5d26e6abbfadbdcf8edd4b2f0.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/156160099583-disk-tormoznoi-pered-m10-ford-transit-06</url>
-			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>3650.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -3906,7 +3906,7 @@
 		<offer id="1301104">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/829643130433-krishka-rasshiritelnogo-bachka-ford-tran</url>
-			<outlets><outlet instock="20" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="19" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5154,7 +5154,7 @@
 		<offer id="3823">
 			<picture>https://static.tildacdn.com/stor3135-6232-4562-b637-653736356135/a8707dc868d33e11c03b804612fbf827.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/280105579893-tormoznie-kolodki-zadnie-ford-transit-06</url>
-			<outlets><outlet instock="13" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="12" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1850.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5190,7 +5190,7 @@
 		<offer id="3906/">
 			<picture>https://static.tildacdn.com/stor3236-6136-4130-b934-636633306532/25452f1dff58e185faec79bfb311c0cf.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/491654736213-tormoznie-kolodki-perednie-ford-transit</url>
-			<outlets><outlet instock="8" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="7" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>2450.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5271,7 +5271,7 @@
 		<offer id="1430502">
 			<picture>https://static.tildacdn.com/stor6463-3835-4061-a463-316232653064/0120352b2a5f047cbe412c56508e5aec.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/197506505503-uplotnitel-gtss-ford-transit-06gt-ford</url>
-			<outlets><outlet instock="12" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="10" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>550.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5361,7 +5361,7 @@
 		<offer id="1671689">
 			<picture>https://static.tildacdn.com/stor3439-3231-4464-b465-613933636165/1b628f225e9a299da86aa5917ca1f750.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/597330572023-fonar-gabaritnii-bokovoi-ford-tranzit-20</url>
-			<outlets><outlet instock="7" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>750.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -5370,7 +5370,7 @@
 		<offer id="1732840">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/134683979083-fonar-osvesch-zad-nomera-ford</url>
-			<outlets><outlet instock="8" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="6" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>350.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7216,7 +7216,7 @@
 		<offer id="87001">
 			<picture>https://static.tildacdn.com/stor6136-3435-4065-a262-653530393732/808a253796cb461094f78af45804f4a5.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/611726173873-shtutser-prokachnoi-tormoznogo-supporta</url>
-			<outlets><outlet instock="39" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="34" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>100.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7225,7 +7225,7 @@
 		<offer id="2350852">
 			<picture>https://static.tildacdn.com/stor3435-3035-4865-b336-333761303932/e73ec5f9a7d70d3e47623cc8a5808521.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/436908658913-gtss-glavnii-tsilindr-stsepleniya-usilvt</url>
-			<outlets><outlet instock="30" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="29" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>2900.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -7252,7 +7252,7 @@
 		<offer id="1930091/">
 			<picture>https://static.tildacdn.com/stor6531-3964-4362-a136-656363346664/ca4660a79cd8085a5876b8d539ec4e71.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/680096193463-filtr-toplivnii-ford-transit-06gt-155-ls</url>
-			<outlets><outlet instock="23" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="20" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -9456,7 +9456,7 @@
 		<offer id="1459686/">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/475848923913-knopka-steklopodyomnika-dvoinaya-s-odina</url>
-			<outlets><outlet instock="6" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="5" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1300.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>569188313073</categoryId>
@@ -14226,7 +14226,7 @@
 		<offer id="AECC181">
 			<picture>https://static.tildacdn.com/stor6664-6539-4866-a166-353235396239/b3ec34924f8c634f87fa70ebfbb265ed.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/538853963483-razyom-datchika-zadnego-hoda-razyom-datc</url>
-			<outlets><outlet instock="13" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="12" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>300.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>468172102173</categoryId>
