@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26T09:10:33+03:00">
+<yml_catalog date="2026-12-26T09:40:09+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -1236,15 +1236,6 @@
 			<categoryId>273098463073</categoryId>
 			<name>Фильтр салона (не угольный) Ford Transit 2014&gt; FORD</name>
 		</offer>
-		<offer id="NLL1654001">
-			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
-			<url>https://trivan.ru/catalog/tproduct/755871539513-podkrilok-ford-transit-2014-perednii-lev</url>
-			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
-			<price>1000.00</price>
-			<currencyId>RUR</currencyId>
-			<categoryId>273098463073</categoryId>
-			<name>Подкрылок FORD Transit 2014- (передний левый) TOTEM</name>
-		</offer>
 		<offer id="1832493">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/133527553893-fonar-gabaritnii-bokovoi-ford-transit-20</url>
@@ -1426,21 +1417,21 @@
 		</offer>
 		<offer id="ATY 0105170021">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
-			<url>https://trivan.ru/catalog/tproduct/390156663453-zerkalo-zadnego-vida-ford-ttg-s-2014-pra</url>
+			<url>https://trivan.ru/catalog/tproduct/390156663453-zerkalo-zadnego-vida-pravoe-ford-transit</url>
 			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>11000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
-			<name>Зеркало заднего вида FORD TTG с 2014- правое ATY</name>
+			<name>Зеркало заднего вида правое Ford Transit 2014&gt; ATY</name>
 		</offer>
 		<offer id="ATY 0105170022">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
-			<url>https://trivan.ru/catalog/tproduct/833993372493-zerkalo-zadnego-vida-ford-ttg-s-2014-lev</url>
+			<url>https://trivan.ru/catalog/tproduct/833993372493-zerkalo-zadnego-vida-levoe-ford-transit</url>
 			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>11000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
-			<name>Зеркало заднего вида FORD TTG с 2014- левое ATY</name>
+			<name>Зеркало заднего вида левое Ford Transit 2014&gt; ATY</name>
 		</offer>
 		<offer id="ATY 0105100001">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
@@ -1841,7 +1832,7 @@
 		<offer id="1820757">
 			<picture>https://static.tildacdn.com/stor3333-3732-4537-a638-636436373930/ae6e0ad698e6875d941845ede534ed3b.png</picture>
 			<url>https://trivan.ru/catalog/tproduct/958512378173-brizgovik-perednego-kolesa-lev-ford-tran</url>
-			<outlets><outlet instock="2" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="1" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>1600.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>273098463073</categoryId>
