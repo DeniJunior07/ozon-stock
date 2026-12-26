@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-26T12:40:09+03:00">
+<yml_catalog date="2026-12-26T13:40:27+03:00">
 	<shop>
 		<name>Автозапчасти для коммерческого транспорта</name>
 		<company>Триван</company>
@@ -11822,7 +11822,7 @@
 		<offer id="1829179">
 			<picture>https://static.tildacdn.com/stor3137-6631-4139-b737-663032333031/14525d9b43f99749fab4bd01e22fe0b4.jpg</picture>
 			<url>https://trivan.ru/catalog/tproduct/304321062133-maslyanii-ohladitel-peugeotcitroenford-t</url>
-			<outlets><outlet instock="4" warehouse_name="Саранск Тарантас"/></outlets>
+			<outlets><outlet instock="3" warehouse_name="Саранск Тарантас"/></outlets>
 			<price>7000.00</price>
 			<currencyId>RUR</currencyId>
 			<categoryId>368347127813</categoryId>
