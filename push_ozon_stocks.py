@@ -1,10 +1,23 @@
 import os, sys, json, urllib.request, xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
 
 CLIENT_ID = os.environ["OZON_CLIENT_ID"]
 API_KEY = os.environ["OZON_API_KEY"]
 WAREHOUSE_ID = int(os.environ["OZON_WAREHOUSE_ID"])
 YML_URL = os.environ["TILDA_YML_URL"]
 DRY_RUN = "--dry-run" in sys.argv
+FORCE = "--force" in sys.argv
+
+MSK = timezone(timedelta(hours=3))
+
+def is_sunday(now):
+    return now.weekday() == 6
+
+def is_holiday_pause(now):
+    y = now.year
+    new_year_start = datetime(y, 12, 31, 12, 0, tzinfo=MSK)
+    new_year_end = datetime(y + 1, 1, 4, 9, 0, tzinfo=MSK)
+    return new_year_start <= now < new_year_end
 
 def ozon_post(endpoint, payload):
     req = urllib.request.Request(
@@ -63,6 +76,14 @@ def push(items):
     return ok, problems
 
 def main():
+    now = datetime.now(MSK)
+    if is_sunday(now) and not FORCE:
+        print("Voskresenye: obnovlenie ostatkov propushcheno")
+        return
+    if is_holiday_pause(now) and not FORCE:
+        print("Prazdnichnaya pauza (31.12 12:00 - 04.01 09:00): obnovlenie propushcheno")
+        return
+
     path = download_yml()
     stocks = parse_yml(path)
     known = get_ozon_offer_ids()
