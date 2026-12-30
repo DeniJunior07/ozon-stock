@@ -19,6 +19,9 @@ def is_holiday_pause(now):
     new_year_end = datetime(y + 1, 1, 4, 9, 0, tzinfo=MSK)
     return new_year_start <= now < new_year_end
 
+def is_night_pause(now):
+    return now.hour >= 17 or now.hour < 9
+
 def ozon_post(endpoint, payload):
     req = urllib.request.Request(
         "https://api-seller.ozon.ru" + endpoint,
@@ -82,6 +85,9 @@ def main():
         return
     if is_holiday_pause(now) and not FORCE:
         print("Prazdnichnaya pauza (31.12 12:00 - 04.01 09:00): obnovlenie propushcheno")
+        return
+    if is_night_pause(now) and not FORCE:
+        print("Nochnaya pauza (17:00 - 09:00): obnovlenie propushcheno")
         return
 
     path = download_yml()
