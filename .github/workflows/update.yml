@@ -19,4 +19,4 @@ jobs:
           OZON_API_KEY: ${{ secrets.OZON_API_KEY }}
           OZON_WAREHOUSE_ID: ${{ secrets.OZON_WAREHOUSE_ID }}
           TILDA_YML_URL: ${{ secrets.TILDA_YML_URL }}
-        run: python push_ozon_stocks.py --dry-run
+        run: python push_ozon_stocks.py
